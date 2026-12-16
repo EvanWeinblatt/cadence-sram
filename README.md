@@ -4,6 +4,8 @@ A 2 × 6 SRAM array with 6T bit cells in Cadence Virtuoso using gpdk045. The des
 
 I checked bit-cell device sizing and address mapping, reviewed readbacks for three data patterns, and independently verified the marked read/write access delays. The nominal Spectre run passed 36 writes and 36 reads at 20 MHz and 1.10 V. The final Assura check reported zero DRC violations and a matching LVS result.
 
+**Original project dates.** The saved Spectre verification results are dated November 26, 2026. The final VLSI report is dated December 1, 2026.
+
 ## Source and verification
 
 - [design.py](design.py) generates the Spectre netlist, testbench, address sequence, and circuit data.
